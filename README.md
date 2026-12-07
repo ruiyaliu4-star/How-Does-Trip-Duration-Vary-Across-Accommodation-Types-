@@ -39,3 +39,39 @@ Compare the average travel days for different types of accommodation (Hotel, Air
 ### 1. Read a CSV file
 ```python
 df = pd.read_csv('data/Travel_details_dataset.csv')
+```
+This reads the CSV file and stores the table in a pandas DataFrame called `df`.
+
+### 2. Calculate a mean
+```python
+df['Duration (days)'].mean()
+```
+This selects the `Duration (days)` column and calculates its average.
+
+### 3. Make a scatter plot
+```python
+plt.scatter(df['Traveler age'], df['days'])
+```
+This plots Traveler age on the x-axis and days on the y-axis.
+
+## How I Used GenAI
+
+
+## What I Learned
+
+
+## Notebook
+[Open the Jupyter notebook](notebook/traveler age project.ipynb)
+
+## My Colab Notebook
+The submitted notebook is available here:
+
+[Open My Jupyter Notebook](https://drive.google.com/file/d/1VOxt15QOg2-UCkL-bt2u8nG-z-0tpAGs/view?usp=sharing)
+
+> Make sure the Google Drive sharing setting is **Anyone with the link → Viewer** so the notebook can be opened by your instructor.
+
+
+## Project Demonstration Video
+The submitted student repository should also contain an MP4 laptop screen recording demonstrating the project. In the video, briefly show the GitHub README, open/run the notebook, explain the two figures, and explain at least one code block.
+
+Example filename: `video/project_demo.mp4`
