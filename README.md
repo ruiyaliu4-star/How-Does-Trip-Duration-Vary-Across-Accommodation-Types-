@@ -57,9 +57,6 @@ While working on this project, I asked Generative AI to help explain the paramet
 ## What I Learned
 Through this project, I learned how to use pandas to load CSV datasets, compute basic summary statistics, generate and export visual charts using matplotlib, and write a Markdown README.md file to showcase my first data analysis project on GitHub.
 
-## Notebook
-[Open the Jupyter notebook](notebook/traveler age project.ipynb)
-
 ## My Colab Notebook
 The submitted notebook is available here:
 
