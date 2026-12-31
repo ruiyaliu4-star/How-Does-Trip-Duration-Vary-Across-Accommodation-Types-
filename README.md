@@ -37,6 +37,7 @@ Compare the average travel days for different types of accommodation (Hotel, Air
 ### 1. Loading the CSV Data File
 ```python
 df = pd.read_csv('data/Travel_details_dataset.csv')
+```
 Code Explanation: Uses the pandas read_csv function to load the CSV dataset stored in the data/ directory and saves the tabular data into a DataFrame object named df.
 
 ### 2. Calculating Average Trip Duration
