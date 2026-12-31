@@ -34,29 +34,28 @@ Compare the average travel days for different types of accommodation (Hotel, Air
 
 ## Code I Can Explain
 
-### 1. Read a CSV file
+### 1. Loading the CSV Data File
 ```python
 df = pd.read_csv('data/Travel_details_dataset.csv')
-```
-This reads the CSV file and stores the table in a pandas DataFrame called `df`.
+Code Explanation: Uses the pandas read_csv function to load the CSV dataset stored in the data/ directory and saves the tabular data into a DataFrame object named df.
 
-### 2. Calculate a mean
+### 2. Calculating Average Trip Duration
 ```python
 df['Duration (days)'].mean()
 ```
-This selects the `Duration (days)` column and calculates its average.
+Selects the Duration (days) column from the DataFrame and calls .mean() to calculate the average trip duration across all travelers.
 
-### 3. Make a scatter plot
+### 3. Plotting the Scatter Plot of Age vs. Trip Duration
 ```python
-plt.scatter(df['Traveler age'], df['days'])
+plt.scatter(df['Traveler age'], df['Duration (days)'])
 ```
-This plots Traveler age on the x-axis and days on the y-axis.
+Uses matplotlib's plt.scatter() to create a scatter plot, setting the X-axis to traveler age (Traveler age) and the Y-axis to trip duration (Duration (days)).
 
 ## How I Used GenAI
-
+While working on this project, I asked Generative AI to help explain the parameter mapping of plt.scatter() and how to adjust axis labels (xlabel and ylabel) to enhance chart readability. I made sure I fully understood every line of code before applying it to my Colab notebook.
 
 ## What I Learned
-
+Through this project, I learned how to use pandas to load CSV datasets, compute basic summary statistics, generate and export visual charts using matplotlib, and write a Markdown README.md file to showcase my first data analysis project on GitHub.
 
 ## Notebook
 [Open the Jupyter notebook](notebook/traveler age project.ipynb)
